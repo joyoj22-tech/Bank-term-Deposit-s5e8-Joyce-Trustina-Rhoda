@@ -26,7 +26,6 @@ pdays	numeric	Days since the client was last contacted (-1 = never)
 previous	numeric	Number of contacts before this campaign
 poutcome	categorical	Outcome of the previous marketing campaign
 
-
 The Metric
 The ROC-AUC measures how well the model ranks the clients: it is the probability that a randomly selected subscriber gets a higher score than a randomly selected non-subscriber. A perfect ranking scores 1.0, and random guessing scores 0.5. This matters because only 12.1% of the clients subscribed. Always predicting “no” would give an accuracy of 87.9%but a ROC-AUC of only 0.5.(Moro et al., 2014) also used AUC to evaluate models on bank telemarketing data.
 
@@ -38,7 +37,6 @@ When comparing subscription rates (from our bar charts compared with the overall
 
 Numeric Features.
 Some Numeric Distributions are highly skewed to the right, such as `balance`, `duration`, and `campaign`. 
-
 Feature	Mean	Median	Maximum
 balance	1,204	634	99,717
 Duration(s)	256	133	4,918
@@ -65,6 +63,7 @@ duration_log
 month_num
 	Month name converted to 
 1-12	Gives the models the chronological order.
+
 
 Encoding and scaling. However, LightGBM doesn't require one-hot encoding, as the 9 columns of text are converted to the panda’s category type and fed to LightGBM directly . pd.get_dummies(drop_first=True) was utilized for Logistic Regression and Random Forest, as these models require numbers. Note that the StandardScaler is only applied to Logistic Regression, which assumes that the features have similar scales for the model to converge, while tree models don't require any scaling. The median imputer and the scaler are fitted in each training fold using a scikit-learn Pipeline, no validation data is used for fitting them.
 
