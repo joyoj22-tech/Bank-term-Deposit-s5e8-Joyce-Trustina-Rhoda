@@ -2,11 +2,11 @@ BINARY CLASSIFICATION WITH A BANK DATASET (PLAYGROUND S5E8)
 Competition link: https://www.kaggle.com/competitions/playground-series-s5e8. 
 
 Target: `y`
- (1 = client subscribes to a term deposit)
- (0 = client does not subscribe to a term deposit).
+(1 = client subscribes to a term deposit)
+(0 = client does not subscribe to a term deposit).
 Evaluation Metric: ROC-AUC (Receiver Operating Characteristic - Area Under the Curve).
 
- Problem and Data
+Problem and Data
 The aim is to predict whether or not a client will sign up for a bank term deposit, given marketing campaign data (Kaggle, 2025).
 Dataset size
 There are 750,000 training rows and 250,000 test rows.
@@ -25,6 +25,7 @@ campaign	numeric	Number of contacts during this campaign
 pdays	numeric	Days since the client was last contacted (-1 = never)
 previous	numeric	Number of contacts before this campaign
 poutcome	categorical	Outcome of the previous marketing campaign
+
 
 The Metric
 The ROC-AUC measures how well the model ranks the clients: it is the probability that a randomly selected subscriber gets a higher score than a randomly selected non-subscriber. A perfect ranking scores 1.0, and random guessing scores 0.5. This matters because only 12.1% of the clients subscribed. Always predicting “no” would give an accuracy of 87.9%but a ROC-AUC of only 0.5.(Moro et al., 2014) also used AUC to evaluate models on bank telemarketing data.
