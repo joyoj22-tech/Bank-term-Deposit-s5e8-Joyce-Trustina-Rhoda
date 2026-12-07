@@ -120,13 +120,16 @@ The public and private scores are calculated on separate test sets, so there wil
 
 **Team Members and Roles**
 
-Joyce
+*Joyce*
+
  Data loading, Exploratory Data Analysis (EDA), visualizations and writing the data dictionary.
 
-Trustina
+*Trustina*
+
 Feature Engineering, categorical encoding, anomaly handling, and Preprocessing, reviewing the feature engineering code, and the feature ablation check for Logistic Regression.
 
-Rhoda
+*Rhoda*
+
 Model training (LightGBM), validation scheme (5-Fold CV), hyperparameter tuning and final submission generation (averaging the predictions of the fivefold models).
 
 
