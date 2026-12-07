@@ -138,13 +138,23 @@ Model training (LightGBM), validation scheme (5-Fold CV), hyperparameter tuning 
 
 
 **References**
-Abdurahmonov, J. (2026). Stack vs blend [Kaggle notebook]. Kaggle. https://www.kaggle.com/code/jonibekabdurahmonov/stack-vs-blend
 
-Asilburakcan. (2026). Bank term deposit prediction classification [Kaggle notebook]. Kaggle. https://www.kaggle.com/code/asilburakcan/bank-term-deposit-prediction-classification
+Abdurahmonov, J. (2026). *Stack vs blend* [Kaggle notebook]. Kaggle. https://www.kaggle.com/code/jonibekabdurahmonov/stack-vs-blend
 
-Course lecturer. (2025). Titanic: Exploring the data and making a first submission [Colab notebook]. [Unpublished course material].
+Asilburakcan. (2026). *Bank term deposit prediction classification* [Kaggle notebook]. Kaggle. https://www.kaggle.com/code/asilburakcan/bank-term-deposit-prediction-classification
 
-Kaggle. (2025). Binary classification with a bank dataset (Playground Series S5E8) [Competition]. https://www.kaggle.com/competitions/playground-series-s5e8
+Course lecturer. (2025). *Titanic: Exploring the data and making a first submission* [Colab notebook]. Unpublished course material.
 
-Moro, S., Cortez, P., & Rita, P. (2014). A data-driven approach to predict the success of bank telemarketing. Decision Support Systems, 62, 22–31. https://doi.org/10.1016/j.dss.2014.03.001
+Kaggle. (2025). *Binary classification with a bank dataset (Playground Series S5E8)* [Competition]. https://www.kaggle.com/competitions/playground-series-s5e8
+
+Moro, S., Cortez, P., & Rita, P. (2014). A data-driven approach to predict the success of bank telemarketing. *Decision Support Systems, 62*, 22–31. https://doi.org/10.1016/j.dss.2014.03.001
+
+
+
+
+
+
+
+
+Support Systems, 62, 22–31. https://doi.org/10.1016/j.dss.2014.03.001
 
