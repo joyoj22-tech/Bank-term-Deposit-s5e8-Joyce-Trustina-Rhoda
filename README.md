@@ -147,8 +147,7 @@ Course lecturer. (2025). *Titanic: Exploring the data and making a first submiss
 
 Kaggle. (2025). *Binary classification with a bank dataset (Playground Series S5E8)* [Competition]. https://www.kaggle.com/competitions/playground-series-s5e8
 
-Moro, S., Cortez, P., & Rita, P. (2014). A data-driven approach to predict the success of bank telemarketing. *Decision Support Systems, 62*, 22–31. https://doi.org/10.1016/j.dss.2014.03.001
-
+Moro, S., Cortez, P., & Rita, P. (2014). A data-driven approach to predict the success of bank telemarketing. *Decision 
 
 
 
